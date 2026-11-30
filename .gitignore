@@ -1,0 +1,15 @@
+# dependencies & builds
+node_modules/
+dist/
+
+# secrets — contains the database password
+.env
+.env.*
+!.env.example
+
+# logs / OS / editor
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
